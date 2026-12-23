@@ -1,0 +1,332 @@
+﻿leaf_id,label,depth,residual,terms,any_support,primary_count,adjusted_primary_count,primary_share_all_docs,tied_primary_count,discordant_primary_count
+F01.1.1.1,kitchen waste treatment / waste treatment device,4,False,20,2015,313,21,0.01604469961041624,255,292
+F01.1.1.2,fixedly installed / shell,4,False,16,2156,167,31,0.008560590526963298,132,138
+F01.1.1.3,waste treatment box / filter plate,4,False,8,746,29,22,0.0014865696124666803,26,14
+F01.1.1.4,kitchen garbage treatment / garbage treatment device,4,False,7,250,34,50,0.001742874718064384,27,3
+F01.1.1.R,Residual / unclassified terms,4,True,8,582,94,64,0.004818535985236826,80,45
+F01.1.10,transverse plate / vertical,3,False,7,355,37,46,0.0018966577814230059,32,10
+F01.1.11,protective / environmental protection,3,False,6,232,39,57,0.0019991798236620876,22,7
+F01.1.2.1,filtering frame / collecting frame,4,False,9,623,28,27,0.0014353085913471396,25,10
+F01.1.2.2,supporting column / connecting column,4,False,8,518,29,40,0.0014865696124666803,23,6
+F01.1.2.3,supporting plate / supporting frame,4,False,8,654,68,56,0.003485749436128768,53,33
+F01.1.2.4,bearing seat / supporting seat,4,False,8,530,40,40,0.002050440844781628,27,15
+F01.1.2.5,mounting plate / mounting hole,4,False,8,521,67,57,0.003434488415009227,54,29
+F01.1.2.6,support frame / support plate,4,False,7,538,30,35,0.001537830633586221,23,6
+F01.1.2.R,Residual / unclassified terms,4,True,7,645,12,27,0.0006151322534344885,9,4
+F01.1.3.1,clamping block / clamping groove,4,False,15,898,88,48,0.004510969858519582,52,47
+F01.1.3.2,sliding groove / sliding block,4,False,10,479,76,58,0.0038958376050850932,47,24
+F01.1.3.3,fixing plate / fixing frame,4,False,8,610,45,54,0.0023067459503793315,37,17
+F01.1.3.4,feeding groove / collecting groove,4,False,8,558,19,25,0.0009739594012712733,18,6
+F01.1.3.R,Residual / unclassified terms,4,True,5,207,18,54,0.0009226983801517326,13,1
+F01.1.4.1,connecting / rod,4,False,20,1640,146,32,0.0074841090834529425,87,114
+F01.1.4.2,threaded rod / threaded connection,4,False,7,322,19,39,0.0009739594012712733,13,3
+F01.1.4.3,scraping plate / strip,4,False,6,348,23,51,0.0011790034857494362,19,4
+F01.1.4.R,Residual / unclassified terms,4,True,2,82,15,73,0.0007689153167931105,14,1
+F01.1.5.1,cover plate / hinged,4,False,10,949,52,39,0.0026655730982161163,40,24
+F01.1.5.2,sealing cover / sealing ring,4,False,10,463,42,42,0.0021529628870207095,31,13
+F01.1.5.3,barrel cover / treatment barrel,4,False,6,836,22,40,0.0011277424646298955,20,6
+F01.1.5.R,Residual / unclassified terms,4,True,5,122,2,18,0.0001025220422390814,2,0
+F01.1.6.1,lifting device / lifting mechanism,4,False,10,532,43,45,0.00220422390814025,29,10
+F01.1.6.2,leaf / arc,4,False,8,387,11,15,0.0005638712323149477,7,4
+F01.1.6.3,arm / grabbing,4,False,7,318,13,20,0.0006663932745540291,7,3
+F01.1.6.R,Residual / unclassified terms,4,True,5,245,20,61,0.001025220422390814,16,1
+F01.1.7,dining table / leg,3,False,15,734,62,44,0.0031781833094115235,27,23
+F01.1.8,flow guide / guide plate,3,False,14,729,116,58,0.005946278449866721,73,63
+F01.1.9,treatment device capable / preventing,3,False,9,463,38,41,0.0019479188025425466,21,6
+F01.1.R,Residual / unclassified terms,3,True,21,926,133,51,0.006817715808898913,68,86
+F01.2.1.1,grinding mechanism / grinding chamber,4,False,14,992,78,38,0.003998359647324175,66,53
+F01.2.1.10,waste grinding device / kitchen waste grinding,4,False,7,282,41,54,0.0021017018659011686,16,1
+F01.2.1.11,tool bit / triangular,4,False,6,224,33,45,0.0016916136969448432,20,1
+F01.2.1.2,cutter head / cutterhead,4,False,13,785,174,107,0.008919417674800083,74,77
+F01.2.1.3,grinding cavity / shear,4,False,12,990,45,33,0.0023067459503793315,32,28
+F01.2.1.4,cutting / knife,4,False,11,648,74,52,0.0037933155628460118,52,29
+F01.2.1.5,teeth / evenly distributed,4,False,9,467,20,36,0.001025220422390814,12,2
+F01.2.1.6,convex / concave,4,False,9,473,14,24,0.0007176542956735698,9,2
+F01.2.1.7,hard / fiber,4,False,8,342,11,23,0.0005638712323149477,9,3
+F01.2.1.8,grinding disc / grinding structure,4,False,8,672,49,70,0.0025117900348574944,40,12
+F01.2.1.9,grinding ring / fixing ring,4,False,7,547,13,50,0.0006663932745540291,10,4
+F01.2.1.R,Residual / unclassified terms,4,True,5,439,37,78,0.0018966577814230059,32,6
+F01.2.2.1,food waste disposer / kitchen waste disposer,4,False,23,2075,848,291,0.043469345909370516,206,557
+F01.2.2.2,motor shaft / waterproof,4,False,13,579,16,23,0.0008201763379126512,10,7
+F01.2.2.3,conveying section / shredder,4,False,12,713,40,40,0.002050440844781628,22,15
+F01.2.2.4,water falling / thread,4,False,9,454,13,35,0.0006663932745540291,8,2
+F01.2.2.R,Residual / unclassified terms,4,True,11,458,40,72,0.002050440844781628,23,11
+F01.2.3.1,kitchen waste processor / food waste processor,4,False,31,1772,484,93,0.0248103342218577,140,392
+F01.2.3.2,drainage pipe / drainage hole,4,False,6,515,37,89,0.0018966577814230059,29,5
+F01.2.3.R,Residual / unclassified terms,4,True,12,286,27,47,0.0013840475702275989,18,2
+F01.2.4.1,piece / force,4,False,10,616,13,25,0.0006663932745540291,8,4
+F01.2.4.2,connection / elastic,4,False,10,541,16,21,0.0008201763379126512,7,4
+F01.2.4.3,food waste disposer' / casing,4,False,8,326,32,50,0.0016403526758253025,3,3
+F01.2.4.4,position / disassembly,4,False,8,366,8,16,0.0004100881689563256,8,4
+F01.2.4.5,abrasive disc / grind,4,False,7,324,13,37,0.0006663932745540291,5,0
+F01.2.5,sound insulation / absorption,3,False,14,389,43,49,0.00220422390814025,14,11
+F01.2.6,ground food waste / grinder,3,False,8,336,47,61,0.002409267992618413,21,7
+F01.2.R,Residual / unclassified terms,3,True,7,236,8,40,0.0004100881689563256,7,4
+F01.3.1.1,conveying device / conveying mechanism,4,False,11,733,59,38,0.0030244002460529016,44,35
+F01.3.1.2,spiral conveying / spiral blade,4,False,10,527,55,54,0.0028193561615747387,39,16
+F01.3.1.3,conveying pipe / material conveying,4,False,9,767,29,31,0.0014865696124666803,20,10
+F01.3.1.R,Residual / unclassified terms,4,True,9,309,13,23,0.0006663932745540291,9,2
+F01.3.2.1,liquid discharging / discharging pipe,4,False,15,765,68,35,0.003485749436128768,43,35
+F01.3.2.2,discharging port / feeding port,4,False,9,812,84,79,0.004305925774041419,49,26
+F01.3.2.R,Residual / unclassified terms,4,True,2,105,0,37,0.0,0,0
+F01.3.3.1,wheel / belt,4,False,14,789,129,74,0.0066126717244207505,66,59
+F01.3.3.2,transmission shaft / transmission rod,4,False,7,363,26,62,0.0013327865491080582,23,3
+F01.3.4,kitchen waste sorting / sorting device,3,False,19,857,292,159,0.014968218166905885,71,134
+F01.3.5,automatic feeding / automatic kitchen,3,False,15,920,95,64,0.004869797006356366,40,38
+F01.3.6,waste receiving / material receiving,3,False,13,582,86,70,0.0044084478162805,35,29
+F01.3.7,vibrating screen / rake,3,False,7,423,12,27,0.0006151322534344885,8,0
+F01.3.8,conveyor / stock bin,3,False,7,379,47,84,0.002409267992618413,27,7
+F01.3.R,Residual / unclassified terms,3,True,13,670,30,33,0.001537830633586221,20,8
+F01.4.1,waste extrusion / extrusion plate,3,False,19,803,88,40,0.004510969858519582,48,52
+F01.4.2,pressing / hydraulic,3,False,18,1421,134,65,0.006868976830018454,59,71
+F01.4.3,kitchen waste dehydration / dewatering,3,False,17,738,154,96,0.007894197252409267,57,66
+F01.4.4,lead screw / extruder,3,False,11,784,69,71,0.0035370104572483084,29,15
+F01.4.5,electric push rod / push plate,3,False,10,510,73,85,0.0037420545417264713,20,10
+F01.4.6,kitchen waste squeezing / squeezing device,3,False,8,311,49,76,0.0025117900348574944,16,6
+F01.4.7,electric telescopic rod / arrangement,3,False,6,302,46,76,0.0023580069714988724,11,2
+F01.4.8,material pushing / pushing plate,3,False,6,219,14,51,0.0007176542956735698,7,1
+F01.4.R,Residual / unclassified terms,3,True,17,758,72,59,0.0036907935206069303,31,24
+F01.5.1,stirring shaft / paddle,3,False,24,1335,213,93,0.01091859749846217,76,124
+F01.5.2,direction / rotation,3,False,20,795,63,47,0.003229444330531064,34,27
+F01.5.3,rotating shaft / blade,3,False,16,1505,114,50,0.00584375640762764,41,74
+F01.5.4,gear / bevel,3,False,15,664,75,63,0.0038445765839655527,19,23
+F01.5.5,driving shaft / driven,3,False,13,871,56,45,0.002870617182694279,28,28
+F01.5.6,speed reducer / clutch,3,False,8,321,26,50,0.0013327865491080582,10,4
+F01.6.1.1,crushing mechanism / crushing box,4,False,22,1486,154,35,0.007894197252409267,70,122
+F01.6.1.2,kitchen waste crushing / waste crushing device,4,False,7,674,118,142,0.006048800492105803,32,15
+F01.6.1.R,Residual / unclassified terms,4,True,2,53,0,43,0.0,0,0
+F01.6.2,waste smashing / smashing device,3,False,14,630,73,75,0.0037420545417264713,18,15
+F01.6.3,roller / hopper,3,False,14,1080,60,45,0.003075661267172442,25,29
+F01.6.4,crushing bin / feeding bin,3,False,10,932,46,43,0.0023580069714988724,29,19
+F01.6.5,crushed kitchen waste / crushing kitchen,3,False,7,196,15,32,0.0007689153167931105,9,2
+F01.6.R,Residual / unclassified terms,3,True,7,520,78,114,0.003998359647324175,21,10
+F01.7.1,filtering device / net,3,False,18,996,117,63,0.005997539470986262,44,60
+F01.7.2,drum / line,3,False,16,691,53,27,0.0027168341193356572,31,29
+F01.7.3,waste cleaning / cleaning device,3,False,15,660,64,48,0.003280705351650605,25,23
+F01.7.4,filter screen / screen plate,3,False,13,1201,120,78,0.006151322534344884,53,63
+F01.7.5,kitchen waste screening / waste screening device,3,False,10,402,82,88,0.004203403731802337,16,9
+F01.7.R,Residual / unclassified terms,3,True,8,262,24,52,0.001230264506868977,7,1
+F01.8.1,bag breaking / waste bag,3,False,11,680,107,89,0.005484929259790855,31,30
+F01.8.2,plastic bag / waste plastic,3,False,7,309,29,51,0.0014865696124666803,18,4
+F01.8.R,Residual / unclassified terms,3,True,5,167,8,32,0.0004100881689563256,5,0
+F01.9,kitchen waste machine / kitchen waste barrel,2,False,6,149,26,70,0.0013327865491080582,14,2
+F01.R,Residual / unclassified terms,2,True,10,246,20,44,0.001025220422390814,10,2
+F02.1.1.1,solid fuel / manufacturing,4,False,13,1050,158,73,0.008099241336887431,92,87
+F02.1.1.2,raw / kind,4,False,12,753,42,34,0.0021529628870207095,29,17
+F02.1.1.3,polymer / biodegradable,4,False,6,250,16,37,0.0008201763379126512,11,1
+F02.1.1.R,Residual / unclassified terms,4,True,6,193,6,25,0.00030756612671724423,5,0
+F02.1.10,bran / rice,3,False,17,624,77,41,0.003947098626204634,47,37
+F02.1.11,mixed / garden,3,False,14,665,59,36,0.0030244002460529016,42,33
+F02.1.12,content / salt,3,False,13,546,60,41,0.003075661267172442,36,29
+F02.1.13,coarse crushing / particle size,3,False,10,494,30,36,0.001537830633586221,15,13
+F02.1.14,kitchen waste liquid / enzymolysis,3,False,9,661,49,53,0.0025117900348574944,26,12
+F02.1.2.1,producing / adding,4,False,24,1315,154,40,0.007894197252409267,98,115
+F02.1.2.2,ph value / day,4,False,7,271,21,31,0.0010764814435103548,14,4
+F02.1.2.R,Residual / unclassified terms,4,True,3,109,3,39,0.00015378306335862212,2,0
+F02.1.3.1,biodiesel / catalyst,4,False,12,471,28,35,0.0014353085913471396,15,8
+F02.1.3.2,lactic acid / acid fermentation,4,False,10,547,70,58,0.003588271478367849,27,19
+F02.1.3.3,acetic acid / promoting,4,False,6,231,14,36,0.0007176542956735698,9,0
+F02.1.3.R,Residual / unclassified terms,4,True,5,91,20,51,0.001025220422390814,9,0
+F02.1.4.1,feed / animal,4,False,19,1021,133,76,0.006817715808898913,59,68
+F02.1.4.2,benefit / economic,4,False,10,263,20,20,0.001025220422390814,7,4
+F02.1.4.R,Residual / unclassified terms,4,True,2,37,8,32,0.0004100881689563256,8,0
+F02.1.5.1,organic fertilizer / liquid fertilizer,4,False,18,1096,185,69,0.00948328890711503,78,118
+F02.1.5.2,preparing organic fertilizer / prepare,4,False,6,478,13,47,0.0006663932745540291,8,3
+F02.1.5.R,Residual / unclassified terms,4,True,6,225,5,32,0.0002563051055977035,4,2
+F02.1.6.1,soil / conditioner,4,False,15,627,55,38,0.0028193561615747387,31,29
+F02.1.6.2,development / sustainable,4,False,7,193,6,17,0.00030756612671724423,2,0
+F02.1.6.R,Residual / unclassified terms,4,True,2,66,8,60,0.0004100881689563256,8,0
+F02.1.7.1,prepared / potassium,4,False,17,628,33,22,0.0016916136969448432,13,14
+F02.1.7.2,kitchen waste compost / physical,4,False,6,331,37,69,0.0018966577814230059,13,1
+F02.1.8.1,ash / reacting,4,False,10,454,13,21,0.0006663932745540291,5,1
+F02.1.8.2,foreign material / foreign substances,4,False,7,297,29,66,0.0014865696124666803,12,3
+F02.1.8.3,organic matter / inorganic matter,4,False,6,404,52,66,0.0026655730982161163,30,11
+F02.1.9.1,livestock / manure,4,False,9,339,52,59,0.0026655730982161163,22,13
+F02.1.9.2,iii / ii,4,False,6,263,14,43,0.0007176542956735698,7,1
+F02.1.9.3,mixing device / material mixing,4,False,6,416,19,36,0.0009739594012712733,15,4
+F02.1.9.R,Residual / unclassified terms,4,True,2,200,14,74,0.0007176542956735698,6,0
+F02.1.R,Residual / unclassified terms,3,True,9,336,33,59,0.0016916136969448432,16,4
+F02.10,kitchen waste solid / clear,2,False,9,270,31,42,0.0015890916547057618,18,6
+F02.11,s2 / s3,2,False,7,101,14,28,0.0007176542956735698,4,0
+F02.2.1.1,production / hydrogen,4,False,14,622,62,31,0.0031781833094115235,37,32
+F02.2.1.2,methane production / yield,4,False,11,425,31,35,0.0015890916547057618,12,6
+F02.2.1.R,Residual / unclassified terms,4,True,2,39,2,26,0.0001025220422390814,2,0
+F02.2.2.1,reaction tank / anaerobic reaction,4,False,13,1145,64,39,0.003280705351650605,29,35
+F02.2.2.2,carbonization / hydrothermal,4,False,7,219,37,52,0.0018966577814230059,21,6
+F02.2.2.R,Residual / unclassified terms,4,True,4,154,18,61,0.0009226983801517326,10,0
+F02.2.3.1,anaerobic fermentation tank / anaerobic treatment,4,False,14,917,94,33,0.004818535985236826,52,65
+F02.2.3.2,anaerobic reactor / coupling,4,False,6,388,12,32,0.0006151322534344885,8,0
+F02.2.4,municipal sludge / cooperative,3,False,15,611,89,54,0.004562230879639122,38,40
+F02.2.5,kitchen waste biogas / biogas slurry,3,False,11,550,97,86,0.004972319048595448,23,21
+F02.2.6,hydrolytic acidification / hydrolysis,3,False,9,344,41,53,0.0021017018659011686,13,6
+F02.2.7,kitchen waste anaerobic / waste anaerobic fermentation,3,False,9,223,82,90,0.004203403731802337,19,14
+F02.2.8,anaerobic digestion / digestion treatment,3,False,8,353,65,60,0.0033319663727701455,18,19
+F02.2.9,solid phase / water phase,3,False,7,247,39,73,0.0019991798236620876,15,0
+F02.2.R,Residual / unclassified terms,3,True,23,584,55,29,0.0028193561615747387,21,29
+F02.3.1,preservation number / cgmcc,3,False,19,510,52,40,0.0026655730982161163,16,19
+F02.3.2,microbial agent / waste microbial,3,False,18,952,124,67,0.006356366618823047,26,60
+F02.3.3,culture medium / bacterial,3,False,17,711,68,56,0.003485749436128768,13,16
+F02.3.4,decomposing food waste / decomposition,3,False,16,687,64,68,0.003280705351650605,23,17
+F02.3.5,strain / activity,3,False,10,454,21,36,0.0010764814435103548,7,3
+F02.3.6,bacillus subtilis / bacillus licheniformis,3,False,10,270,49,73,0.0025117900348574944,6,5
+F02.3.7,degrading kitchen waste / microbial inoculum,3,False,10,384,40,52,0.002050440844781628,6,7
+F02.3.8,kitchen waste degradation / waste degradation equipment,3,False,9,333,89,102,0.004562230879639122,12,7
+F02.3.R,Residual / unclassified terms,3,True,5,108,33,42,0.0016916136969448432,1,0
+F02.4.1,membrane / mbr,3,False,12,540,28,34,0.0014353085913471396,7,4
+F02.4.2,carbon source / nitrogen,3,False,11,637,86,75,0.0044084478162805,19,20
+F02.4.3,sedimentation tank / adjusting,3,False,10,408,25,32,0.0012815255279885174,14,8
+F02.4.4,kitchen waste wastewater / wastewater treatment,3,False,10,474,117,118,0.005997539470986262,28,13
+F02.4.5,waste water treatment / kitchen waste water,3,False,9,576,130,124,0.006663932745540291,45,23
+F02.4.6,air floatation / flotation,3,False,8,226,18,35,0.0009226983801517326,3,1
+F02.4.7,emission reduction / waste treatment process,3,False,7,249,20,43,0.001025220422390814,11,1
+F02.4.8,cod / pollutant,3,False,7,240,5,12,0.0002563051055977035,1,0
+F02.4.9,primary / secondary,3,False,6,371,17,52,0.000871437359032192,10,1
+F02.4.R,Residual / unclassified terms,3,True,18,663,72,45,0.0036907935206069303,28,33
+F02.5.1.1,kitchen waste fermentation / fermentation device,4,False,26,1504,273,106,0.013994258765634612,61,170
+F02.5.1.2,waste fermentation liquor / fermentation liquid,4,False,6,195,8,36,0.0004100881689563256,1,1
+F02.5.1.3,fermentation treatment device / pretreatment unit,4,False,6,222,12,39,0.0006151322534344885,6,4
+F02.5.2.1,kitchen waste aerobic / aerobic fermentation,4,False,12,559,86,90,0.0044084478162805,10,11
+F02.5.2.2,kitchen waste composting / composting device,4,False,7,297,75,103,0.0038445765839655527,17,7
+F02.5.2.R,Residual / unclassified terms,4,True,5,228,5,30,0.0002563051055977035,2,0
+F02.5.R,Residual / unclassified terms,3,True,2,32,0,21,0.0,0,0
+F02.6.1,impurity / removal,3,False,16,857,143,101,0.00733032602009432,48,49
+F02.6.2,kitchen waste slurry / sand,3,False,15,742,100,70,0.00512610211195407,19,37
+F02.6.3,kitchen waste pulping / pulping machine,3,False,12,574,62,73,0.0031781833094115235,13,10
+F02.6.4,kitchen waste pretreatment / waste pretreatment device,3,False,11,672,198,173,0.010149682181669058,26,45
+F02.6.5,heavy metal / magnetic,3,False,7,387,24,51,0.001230264506868977,8,2
+F02.7.1,kitchen waste sewage / waste sewage treatment,3,False,13,709,116,108,0.005946278449866721,18,24
+F02.7.2,waste treatment plant / sewage treatment plant,3,False,7,338,24,41,0.001230264506868977,9,1
+F02.7.R,Residual / unclassified terms,3,True,6,139,4,13,0.0002050440844781628,0,0
+F02.8.1,anaerobic digestion tank / floating,3,False,10,408,21,36,0.0010764814435103548,2,1
+F02.8.2,kitchen waste leachate / leachate treatment,3,False,10,355,77,89,0.003947098626204634,12,8
+F02.8.R,Residual / unclassified terms,3,True,2,33,1,27,5.12610211195407e-05,1,0
+F02.9,kitchen waste biological / waste biological treatment,2,False,15,739,83,75,0.0042546647529218785,18,23
+F02.R,Residual / unclassified terms,2,True,5,87,10,37,0.000512610211195407,3,0
+F03.1.1.1,having / housing,4,False,22,1818,155,47,0.007945458273528808,88,116
+F03.1.1.2,food waste treatment / waste treatment apparatus,4,False,18,1991,151,86,0.007740414189050646,65,79
+F03.1.1.3,accommodating / space,4,False,16,887,31,25,0.0015890916547057618,14,16
+F03.1.1.4,agitation / agitating,4,False,8,342,19,44,0.0009739594012712733,10,3
+F03.1.10,apart / inserted,3,False,7,314,12,29,0.0006151322534344885,4,1
+F03.1.2.1,store / vessel,4,False,10,608,38,50,0.0019479188025425466,16,6
+F03.1.2.2,food waste bin / lid,4,False,9,472,67,72,0.003434488415009227,23,12
+F03.1.2.3,food waste container / allow,4,False,7,659,65,88,0.0033319663727701455,20,5
+F03.1.3,drain / sink,3,False,22,1000,102,71,0.005228624154193152,30,47
+F03.1.4,food waste disposal / waste disposal device,3,False,14,907,457,294,0.0234262866516301,83,179
+F03.1.5,disposing food waste / stirring unit,3,False,10,409,116,123,0.005946278449866721,19,13
+F03.1.6,moisture / constitution,3,False,10,565,19,39,0.0009739594012712733,10,5
+F03.1.7,crushed food waste / crushing food,3,False,9,282,17,48,0.000871437359032192,4,0
+F03.1.8,disposal equipment / garbage disposal,3,False,9,325,31,70,0.0015890916547057618,10,3
+F03.1.9,pulverized food / pulverizing,3,False,8,363,34,77,0.001742874718064384,8,0
+F03.1.R,Residual / unclassified terms,3,True,7,209,49,81,0.0025117900348574944,12,3
+F03.10,kitchen waste classification / waste classification treatment,2,False,8,247,73,88,0.0037420545417264713,14,3
+F03.2.1.1,method based / prediction,4,False,9,451,27,42,0.0013840475702275989,8,5
+F03.2.1.2,data / monitoring,4,False,9,431,25,28,0.0012815255279885174,16,12
+F03.2.1.3,early / warning,4,False,6,135,4,16,0.0002050440844781628,0,0
+F03.2.1.4,internet / thing,4,False,6,246,15,39,0.0007689153167931105,10,0
+F03.2.1.R,Residual / unclassified terms,4,True,2,27,3,20,0.00015378306335862212,1,0
+F03.2.2.1,information / server,4,False,9,368,27,34,0.0013840475702275989,10,6
+F03.2.2.2,payment / user,4,False,8,382,18,28,0.0009226983801517326,8,3
+F03.2.2.3,wireless / remote,4,False,6,238,5,26,0.0002563051055977035,4,1
+F03.2.2.R,Residual / unclassified terms,4,True,5,140,17,38,0.000871437359032192,9,1
+F03.2.3,weight / weighing,3,False,18,719,48,35,0.002460529013737954,15,17
+F03.2.4,optimization / determining,3,False,14,455,19,20,0.0009739594012712733,6,5
+F03.2.5,image / dinner,3,False,12,358,20,26,0.001025220422390814,3,3
+F03.2.6,waste reduction / reducing food,3,False,9,371,78,108,0.003998359647324175,10,1
+F03.2.R,Residual / unclassified terms,3,True,9,291,14,29,0.0007176542956735698,4,1
+F03.3.1.1,temperature / humidity,4,False,6,395,4,28,0.0002050440844781628,2,1
+F03.3.1.2,value / values,4,False,6,289,6,25,0.00030756612671724423,1,0
+F03.3.1.3,temperature sensor / controller,4,False,6,475,16,48,0.0008201763379126512,7,0
+F03.3.1.R,Residual / unclassified terms,4,True,5,250,6,43,0.00030756612671724423,2,0
+F03.3.2,control method / control unit,3,False,20,1002,48,35,0.002460529013737954,9,22
+F03.3.3,control circuit / current,3,False,15,602,37,44,0.0018966577814230059,4,6
+F03.3.4,electromagnetic valve / discharge valve,3,False,12,505,30,37,0.001537830633586221,9,11
+F03.3.5,control panel / switch,3,False,11,572,15,39,0.0007689153167931105,6,3
+F03.3.6,water supply / air supply,3,False,10,434,45,75,0.0023067459503793315,20,9
+F03.3.7,intelligent kitchen waste / module,3,False,10,637,65,104,0.0033319663727701455,22,9
+F03.3.8,kitchen waste vacuum / vacuum pump,3,False,9,348,31,44,0.0015890916547057618,12,4
+F03.3.9,negative pressure / positive,3,False,6,301,18,48,0.0009226983801517326,7,2
+F03.3.R,Residual / unclassified terms,3,True,5,157,16,53,0.0008201763379126512,5,0
+F03.4.1.1,discharge gate / rubbish,4,False,24,850,76,58,0.0038958376050850932,12,24
+F03.4.1.2,kitchen waste truck / jar,4,False,14,455,61,57,0.0031269222882919826,1,9
+F03.4.2,food waste treating / waste treating device,3,False,16,841,275,226,0.014096780807873693,16,59
+F03.4.3,meal kitchen waste / waste material,3,False,11,314,41,68,0.0021017018659011686,7,1
+F03.5.1,kitchen waste collecting / waste collecting device,3,False,17,888,168,139,0.008611851548082838,20,39
+F03.5.2,transport vehicle / waste transport,3,False,16,649,66,55,0.0033832273938896864,10,14
+F03.5.3,food waste collection / collection device,3,False,15,660,158,129,0.008099241336887431,20,43
+F03.5.4,collecting food waste / collected,3,False,6,262,12,37,0.0006151322534344885,2,0
+F03.6.1,closing / door,3,False,14,877,28,35,0.0014353085913471396,7,13
+F03.6.2,food waste input / input unit,3,False,10,456,36,52,0.0018453967603034652,9,7
+F03.6.3,food waste discharge / discharge pipe,3,False,9,474,23,47,0.0011790034857494362,2,1
+F03.6.4,type kitchen waste / type food,3,False,7,537,72,145,0.0036907935206069303,14,7
+F03.7.1,kitchen waste transfer / transfer screw,3,False,9,330,36,65,0.0018453967603034652,10,6
+F03.7.2,treatment station / compared,3,False,7,234,8,22,0.0004100881689563256,0,0
+F03.7.R,Residual / unclassified terms,3,True,4,127,18,52,0.0009226983801517326,3,0
+F03.8,kitchen waste on-site / waste on-site treatment,2,False,11,224,31,45,0.0015890916547057618,4,2
+F03.9,food waste processing / kitchen waste processing,2,False,10,420,122,140,0.006253844576583965,12,9
+F03.R,Residual / unclassified terms,2,True,11,269,40,59,0.002050440844781628,1,2
+F04.1.1,kitchen waste heat / waste heat recovery,3,False,13,319,58,53,0.0029731392249333606,11,9
+F04.1.2,solar / power generation,3,False,12,584,57,58,0.00292187820381382,12,15
+F04.1.3,combustion / furnace,3,False,12,453,33,47,0.0016916136969448432,6,6
+F04.1.4,circulating / pump,3,False,8,516,30,55,0.001537830633586221,8,3
+F04.1.5,hot air / hot water,3,False,6,299,17,83,0.000871437359032192,7,0
+F04.1.6,flue gas / incineration,3,False,6,181,27,62,0.0013840475702275989,8,0
+F04.1.R,Residual / unclassified terms,3,True,10,586,75,99,0.0038445765839655527,8,8
+F04.2.1,waste gas treatment / kitchen waste gas,3,False,15,838,133,103,0.006817715808898913,18,38
+F04.2.2,waste deodorization / deodorization device,3,False,12,540,62,68,0.0031781833094115235,15,11
+F04.2.3,activated carbon adsorption / activated carbon filter,3,False,10,540,37,61,0.0018966577814230059,6,2
+F04.2.4,spraying / spray,3,False,10,523,17,48,0.000871437359032192,4,2
+F04.2.5,gas purification / purification device,3,False,8,283,36,78,0.0018453967603034652,7,1
+F04.2.6,malodorous gas / tower,3,False,7,254,7,24,0.0003588271478367849,1,1
+F04.2.R,Residual / unclassified terms,3,True,4,174,4,44,0.0002050440844781628,1,0
+F04.3.1,air inlet / air outlet,3,False,20,1170,67,37,0.003434488415009227,13,35
+F04.3.2,condensed / vapor,3,False,13,539,39,60,0.0019991798236620876,10,4
+F04.3.3,exhaust fan / exhaust pipe,3,False,9,509,25,56,0.0012815255279885174,6,5
+F04.3.R,Residual / unclassified terms,3,True,10,357,10,38,0.000512610211195407,4,1
+F04.4.1.1,kitchen waste drying / drying device,4,False,14,853,81,67,0.004152142710682797,18,27
+F04.4.1.2,food waste drying / waste drying apparatus,4,False,7,372,46,69,0.0023580069714988724,8,6
+F04.4.1.R,Residual / unclassified terms,4,True,2,151,1,45,5.12610211195407e-05,0,0
+F04.4.2,dry food waste / wet,3,False,9,512,23,70,0.0011790034857494362,4,4
+F04.4.3,food waste dryer / heating unit,3,False,6,294,37,63,0.0018966577814230059,0,0
+F04.4.R,Residual / unclassified terms,3,True,9,307,23,53,0.0011790034857494362,2,0
+F04.5.1,odor / generated,3,False,11,514,17,28,0.000871437359032192,3,3
+F04.5.2,suction pipe / suction pump,3,False,7,213,16,45,0.0008201763379126512,6,0
+F04.5.3,deodorizing device / remove,3,False,6,338,5,50,0.0002563051055977035,2,1
+F04.5.4,kitchen waste odor / waste odor treatment,3,False,6,143,26,46,0.0013327865491080582,0,0
+F04.6.1,peculiar smell / bad smell,3,False,12,421,88,100,0.004510969858519582,5,11
+F04.6.2,sterilization / ultraviolet,3,False,10,415,21,52,0.0010764814435103548,2,0
+F04.6.R,Residual / unclassified terms,3,True,2,110,4,64,0.0002050440844781628,0,0
+F04.7,heating / heat conduction,2,False,23,1078,73,48,0.0037420545417264713,8,27
+F04.R,Residual / unclassified terms,2,True,4,87,0,42,0.0,0,0
+F05.1,oilwater separation / waste oilwater,2,False,31,1389,291,129,0.014916957145786345,26,162
+F05.10,oilwater separator / solidliquid separator,2,False,9,781,36,72,0.0018453967603034652,9,5
+F05.11,kitchen waste separation / waste separation device,2,False,8,274,25,53,0.0012815255279885174,7,1
+F05.12,treatment all-in-one machine / waste treatment all-in-one,2,False,6,179,42,90,0.0021529628870207095,4,2
+F05.13,waste harmless treatment / kitchen waste harmless,2,False,6,161,36,82,0.0018453967603034652,1,1
+F05.2,kitchen waste oil / extraction,2,False,27,1275,218,92,0.011174902604059872,18,128
+F05.3.1,kitchen waste storage / storage device,3,False,11,701,73,92,0.0037420545417264713,2,3
+F05.3.2,storage tank / water storage,3,False,10,602,43,86,0.00220422390814025,4,2
+F05.3.R,Residual / unclassified terms,3,True,5,208,16,58,0.0008201763379126512,2,1
+F05.4,outlet pipe / inlet pipe,2,False,25,1132,96,60,0.004921058027475908,5,41
+F05.5,solidliquid separation / waste solidliquid,2,False,21,1347,251,174,0.012866516301004716,6,87
+F05.6,kitchen waste grease / catering waste,2,False,18,810,103,83,0.005279885175312692,6,32
+F05.7,three-phase / centrifugal machine,2,False,15,620,45,63,0.0023067459503793315,2,10
+F05.8,separating device / waste separating,2,False,14,496,84,106,0.004305925774041419,2,7
+F05.9,kitchen waste biochemical / waste biochemical treatment,2,False,10,272,57,75,0.00292187820381382,1,4
+F05.R,Residual / unclassified terms,2,True,22,695,37,39,0.0018966577814230059,0,11
+F06.1.1,hermetia illucen larvae / larva,3,False,9,244,89,83,0.004562230879639122,15,22
+F06.1.2,hermetia illucen breeding / breeding box,3,False,8,325,27,63,0.0013840475702275989,0,0
+F06.1.R,Residual / unclassified terms,3,True,3,242,14,136,0.0007176542956735698,1,1
+F06.2,soldier fly / black soldier,2,False,8,108,42,51,0.0021529628870207095,0,0
+F06.3,kitchen waste resourceful / waste resourceful treatment,2,False,7,183,45,70,0.0023067459503793315,0,1
+F06.R,Residual / unclassified terms,2,True,9,222,9,25,0.0004613491900758663,1,0
+F07.1,kitchen waste recycling / waste recycling device,2,False,12,439,118,130,0.006048800492105803,1,7
+F07.2,kitchen waste recovery / recovery device,2,False,10,325,49,67,0.0025117900348574944,0,0
+F07.3,household kitchen waste / household food,2,False,7,378,86,173,0.0044084478162805,4,7
+F07.R,Residual / unclassified terms,2,True,4,172,18,78,0.0009226983801517326,1,0
+F08,dish washing / washing machine,1,False,31,1022,137,92,0.007022759893377076,0,51
+F09.1,waste comprehensive / comprehensive treatment,2,False,9,189,35,59,0.0017941357391839244,3,0
+F09.2,waste resource / resource utilization,2,False,9,265,58,71,0.0029731392249333606,0,2
+F09.R,Residual / unclassified terms,2,True,6,121,15,33,0.0007689153167931105,0,1
+F10,kitchen waste integrated / integrated treatment,1,False,15,531,113,115,0.005792495386508099,0,17
+F11,commercial kitchen waste / centralized,1,False,12,273,34,68,0.001742874718064384,0,1
+FR,Residual / unclassified terms,1,True,19,313,28,39,0.0014353085913471396,0,6

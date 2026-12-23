@@ -1,0 +1,3 @@
+Fields: Title OR Abstract
+("food waste" OR "food loss" OR "food scraps" OR "food residue" OR "food residues" OR "food discards" OR "wasted food" OR "restaurant waste" OR "restaurant food waste" OR "catering waste" OR "kitchen waste")
+Retrieval date: not supplied
